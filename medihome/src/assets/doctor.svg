@@ -1,0 +1,7 @@
+<svg width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" fill="#e0e0e0"/>
+  <circle cx="60" cy="50" r="30" fill="#90caf9"/>
+  <rect x="40" y="80" width="40" height="30" fill="#90caf9"/>
+  <text x="60" y="115" font-size="16" text-anchor="middle" fill="#333">Doctor</text>
+</svg>
+

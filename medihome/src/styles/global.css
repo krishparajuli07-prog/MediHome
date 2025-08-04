@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap');
+
+:root {
+  --primary: #1a4ca3;
+  --secondary: #f7fafd;
+  --accent: #ffe000;
+  --text: #222;
+  --border: #e3e8ee;
+}
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: var(--text);
+  background: #f8fafc;
+  margin: 0;
+  padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', Arial, sans-serif;
+  color: var(--primary);
+  margin-top: 0;
+}
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.18s;
+}
+a:hover {
+  color: #0d2c5a;
+}
+hr.sectionDivider {
+  border: none;
+  border-top: 2.5px solid var(--secondary);
+  margin: 3.5rem 0 2.5rem 0;
+  width: 100%;
+  background: transparent;
+}
+
+main {
+  min-height: 70vh;
+  padding: 1rem 0;
+}
+
+button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5em 1.2em;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+input, select, textarea {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.5em;
+  font-size: 1em;
+  margin-top: 0.2em;
+  margin-bottom: 1em;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+@media (max-width: 700px) {
+  main {
+    padding: 0.5rem 0;
+  }
+}

@@ -1,0 +1,30 @@
+.sidebar {
+  width: 200px;
+  background: #f4f8fb;
+  padding: 2rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  min-height: 300px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin-bottom: 1.2rem;
+}
+
+nav a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 1.08rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+} 

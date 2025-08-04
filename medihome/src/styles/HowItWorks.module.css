@@ -1,0 +1,29 @@
+.howItWorks {
+  background: #fff;
+  padding: 2rem 0;
+  text-align: center;
+}
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.step {
+  background: #f0f4f8;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 180px;
+}
+.circle {
+  width: 40px;
+  height: 40px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem auto;
+  font-size: 1.2rem;
+}

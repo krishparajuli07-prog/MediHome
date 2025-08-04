@@ -1,0 +1,81 @@
+.registerContainer {
+  max-width: 370px;
+  margin: 3rem auto;
+  padding: 2rem 2.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  text-align: center;
+}
+
+h2 {
+  color: #007bff;
+  margin-bottom: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-weight: 500;
+  color: #333;
+}
+
+input {
+  margin-top: 0.4rem;
+  padding: 0.6rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 0;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.switch {
+  margin-top: 1rem;
+  font-size: 0.97rem;
+}
+.switch a {
+  color: #007bff;
+  text-decoration: none;
+  margin-left: 0.3rem;
+}
+.switch a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  background-color: #fee;
+  color: #c33;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #fcc;
+  text-align: center;
+}
+
+.form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+} 
